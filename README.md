@@ -1,5 +1,7 @@
 # prifall
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **prifall - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ prifall is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install prifall
+pip install "git+https://github.com/zkzWilliamzhou/prifall.git"
 # or
-npm install prifall
+npm installNone github:zkzWilliamzhou/prifall
 ```
 
 ## Usage
